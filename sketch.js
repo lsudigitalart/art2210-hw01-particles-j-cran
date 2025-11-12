@@ -17,7 +17,7 @@ function draw(){
  fill(255);
  textFont('courier new')
  textSize(36);
- text('Press any key to add wind',15,40);
+ text('Hold any key to add wind',15,40);
 
  noStroke();
  
